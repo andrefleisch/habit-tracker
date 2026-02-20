@@ -1,0 +1,20 @@
+# dependências
+**/node_modules
+
+# builds
+**/dist
+**/build
+
+# ambiente
+**/.env
+**/.env.*
+
+# logs
+**/*.log
+
+# sistema
+.DS_Store
+
+# sqlite
+**/*.db
+**/*.db-journal
